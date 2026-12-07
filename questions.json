@@ -1,0 +1,1652 @@
+[
+  {
+    "id": 1,
+    "unit": 0,
+    "text": "An engineering company compares the financial benefits of using automated technology with those of continuing manual production. Which economic approach supports this evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cost-benefit analysis"
+      },
+      {
+        "id": "B",
+        "text": "Market segmentation"
+      },
+      {
+        "id": "C",
+        "text": "Demand estimation"
+      },
+      {
+        "id": "D",
+        "text": "National accounting"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Cost-benefit analysis compares the expected benefits of an action with its costs."
+  },
+  {
+    "id": 2,
+    "unit": 0,
+    "text": "A company decides to manufacture components in-house rather than purchase them from an outside vendor after evaluating the available alternatives. Which business decision is involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Make-or-buy decision"
+      },
+      {
+        "id": "B",
+        "text": "Market equilibrium"
+      },
+      {
+        "id": "C",
+        "text": "Consumer equilibrium"
+      },
+      {
+        "id": "D",
+        "text": "Price leadership"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A make-or-buy decision compares internal production with purchasing from a supplier."
+  },
+  {
+    "id": 3,
+    "unit": 0,
+    "text": "A firm studies how its production activities are affected by changes in the prices of labour, machinery and raw materials. Which area of economics is most relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microeconomic analysis"
+      },
+      {
+        "id": "B",
+        "text": "International trade"
+      },
+      {
+        "id": "C",
+        "text": "Public finance"
+      },
+      {
+        "id": "D",
+        "text": "Population economics"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Microeconomics examines individual firms, inputs, costs and markets."
+  },
+  {
+    "id": 4,
+    "unit": 0,
+    "text": "An enterprise evaluates whether its existing resources are being used to produce the maximum possible output. Which economic concept is being examined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Productive efficiency"
+      },
+      {
+        "id": "B",
+        "text": "Consumer surplus"
+      },
+      {
+        "id": "C",
+        "text": "Inflation"
+      },
+      {
+        "id": "D",
+        "text": "National expenditure"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Productive efficiency means obtaining the greatest possible output from available inputs."
+  },
+  {
+    "id": 5,
+    "unit": 0,
+    "text": "A company considers the satisfaction and benefits received by society from providing affordable public transport. Which economic objective is being evaluated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Social welfare"
+      },
+      {
+        "id": "B",
+        "text": "Price skimming"
+      },
+      {
+        "id": "C",
+        "text": "Cost minimisation only"
+      },
+      {
+        "id": "D",
+        "text": "Market concentration"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Social welfare considers the benefits and well-being of society."
+  },
+  {
+    "id": 6,
+    "unit": 0,
+    "text": "A manufacturing firm studies the relationship between its total sales receipts and the expenses incurred in producing goods to determine its financial performance. Which concept is relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Profit determination"
+      },
+      {
+        "id": "B",
+        "text": "Marginal utility"
+      },
+      {
+        "id": "C",
+        "text": "Consumer surplus"
+      },
+      {
+        "id": "D",
+        "text": "Fiscal deficit"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Profit is total revenue less total cost."
+  },
+  {
+    "id": 7,
+    "unit": 0,
+    "text": "An enterprise decides to discontinue an outdated production process and adopt a new technology to improve operational efficiency. Which economic consideration supports this decision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Efficient utilisation of resources"
+      },
+      {
+        "id": "B",
+        "text": "Consumer equilibrium"
+      },
+      {
+        "id": "C",
+        "text": "National income distribution"
+      },
+      {
+        "id": "D",
+        "text": "Price elasticity"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Efficient resource use raises output or reduces resources required for production."
+  },
+  {
+    "id": 8,
+    "unit": 0,
+    "text": "An organisation studies how a change in the country's overall employment level influences industrial development. Which branch of economics is relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macroeconomics"
+      },
+      {
+        "id": "B",
+        "text": "Microeconomics"
+      },
+      {
+        "id": "C",
+        "text": "Production management"
+      },
+      {
+        "id": "D",
+        "text": "Cost accounting"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Macroeconomics studies economy-wide employment, output and growth."
+  },
+  {
+    "id": 9,
+    "unit": 0,
+    "text": "A company evaluates the benefits of expanding its production facility against the additional resources required. Which decision-making approach is most suitable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incremental analysis"
+      },
+      {
+        "id": "B",
+        "text": "Consumer utility analysis"
+      },
+      {
+        "id": "C",
+        "text": "Demand contraction"
+      },
+      {
+        "id": "D",
+        "text": "Price discrimination"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Incremental analysis compares additional benefits with additional costs."
+  },
+  {
+    "id": 10,
+    "unit": 0,
+    "text": "An engineering organisation allocates its limited research budget among different innovation projects based on their expected contribution. Which economic issue is involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prioritisation of competing uses of resources"
+      },
+      {
+        "id": "B",
+        "text": "Determination of consumer surplus"
+      },
+      {
+        "id": "C",
+        "text": "Calculation of national income"
+      },
+      {
+        "id": "D",
+        "text": "Regulation of monopoly"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Scarce resources have competing uses, so projects must be prioritised."
+  },
+  {
+    "id": 11,
+    "unit": 0,
+    "text": "A company studies how changes in the country's exchange rate, interest rates and general economic conditions influence its long-term business plans. Which analysis is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macroeconomic analysis"
+      },
+      {
+        "id": "B",
+        "text": "Individual consumer analysis"
+      },
+      {
+        "id": "C",
+        "text": "Marginal utility analysis"
+      },
+      {
+        "id": "D",
+        "text": "Production scheduling"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Exchange rates and interest rates are economy-wide influences on business."
+  },
+  {
+    "id": 12,
+    "unit": 0,
+    "text": "A firm aims to achieve a specified level of output with the minimum possible combination of labour, capital and materials. Which principle is being applied?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Economic efficiency"
+      },
+      {
+        "id": "B",
+        "text": "Consumer preference"
+      },
+      {
+        "id": "C",
+        "text": "Market segmentation"
+      },
+      {
+        "id": "D",
+        "text": "Price skimming"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Economic efficiency seeks the least costly input combination for a target output."
+  },
+  {
+    "id": 13,
+    "unit": 0,
+    "text": "A company examines whether producing an additional batch of goods will improve its overall financial position. Which economic reasoning should it use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incremental cost and benefit analysis"
+      },
+      {
+        "id": "B",
+        "text": "National population analysis"
+      },
+      {
+        "id": "C",
+        "text": "Consumer taste analysis"
+      },
+      {
+        "id": "D",
+        "text": "Fiscal policy analysis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "An additional batch is worthwhile when its incremental benefits exceed its incremental costs."
+  },
+  {
+    "id": 14,
+    "unit": 0,
+    "text": "A business enterprise decides how much capital to invest in machinery while considering the expected return and risk. Which economic activity is involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Investment decision-making"
+      },
+      {
+        "id": "B",
+        "text": "Consumer utility measurement"
+      },
+      {
+        "id": "C",
+        "text": "Market demand estimation only"
+      },
+      {
+        "id": "D",
+        "text": "Income redistribution"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Investment decisions balance expected returns, capital requirements and risk."
+  },
+  {
+    "id": 15,
+    "unit": 0,
+    "text": "An organisation evaluates its performance by comparing the quantity of output produced with the resources consumed. Which measure is most relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Productivity"
+      },
+      {
+        "id": "B",
+        "text": "Inflation"
+      },
+      {
+        "id": "C",
+        "text": "Consumer surplus"
+      },
+      {
+        "id": "D",
+        "text": "Market price"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Productivity measures output relative to the inputs consumed."
+  },
+  {
+    "id": 16,
+    "unit": 0,
+    "text": "An enterprise considers the interests of customers, employees, owners and society while deciding its business objectives. Which approach does this represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stakeholder-oriented business approach"
+      },
+      {
+        "id": "B",
+        "text": "Pure price competition"
+      },
+      {
+        "id": "C",
+        "text": "Monopoly pricing"
+      },
+      {
+        "id": "D",
+        "text": "Consumer equilibrium"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A stakeholder approach considers all groups affected by business decisions."
+  },
+  {
+    "id": 17,
+    "unit": 1,
+    "text": "A consumer purchases a product because it provides satisfaction in fulfilling a particular need. Which economic concept explains this satisfaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Utility"
+      },
+      {
+        "id": "B",
+        "text": "Fixed cost"
+      },
+      {
+        "id": "C",
+        "text": "Supply"
+      },
+      {
+        "id": "D",
+        "text": "Production"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Utility is the satisfaction obtained from consuming a good or service."
+  },
+  {
+    "id": 18,
+    "unit": 1,
+    "text": "A consumer obtains 100 units of satisfaction from consuming five units of a product. Which measure represents the satisfaction obtained from all five units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Marginal utility"
+      },
+      {
+        "id": "B",
+        "text": "Total utility"
+      },
+      {
+        "id": "C",
+        "text": "Average cost"
+      },
+      {
+        "id": "D",
+        "text": "Consumer expenditure"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Total utility adds the satisfaction from all units consumed."
+  },
+  {
+    "id": 19,
+    "unit": 1,
+    "text": "A customer purchases more units of a product when its perceived usefulness is higher than that of alternative products. Which factor influences the purchasing decision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consumer preference"
+      },
+      {
+        "id": "B",
+        "text": "Production capacity"
+      },
+      {
+        "id": "C",
+        "text": "Manufacturing overhead"
+      },
+      {
+        "id": "D",
+        "text": "Government expenditure"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Consumer preferences reflect how people rank the usefulness of alternatives."
+  },
+  {
+    "id": 20,
+    "unit": 1,
+    "text": "A consumer decides how to distribute expenditure between food, clothing and entertainment to obtain the greatest possible satisfaction. Which economic principle is involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Utility maximisation"
+      },
+      {
+        "id": "B",
+        "text": "Profit maximisation"
+      },
+      {
+        "id": "C",
+        "text": "Cost-plus pricing"
+      },
+      {
+        "id": "D",
+        "text": "Production optimisation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Utility maximisation allocates a limited budget to achieve the greatest satisfaction."
+  },
+  {
+    "id": 21,
+    "unit": 1,
+    "text": "A pharmaceutical company observes that demand for a particular medicine remains relatively stable even when its price changes. Which characteristic of demand is illustrated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relatively inelastic demand"
+      },
+      {
+        "id": "B",
+        "text": "Perfectly elastic demand"
+      },
+      {
+        "id": "C",
+        "text": "Perfectly inelastic supply"
+      },
+      {
+        "id": "D",
+        "text": "Excess supply"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Inelastic demand changes relatively little when price changes."
+  },
+  {
+    "id": 22,
+    "unit": 1,
+    "text": "A company observes that a small percentage increase in the price of its product results in a proportionately larger reduction in quantity demanded. Which situation is indicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elastic demand"
+      },
+      {
+        "id": "B",
+        "text": "Inelastic demand"
+      },
+      {
+        "id": "C",
+        "text": "Fixed supply"
+      },
+      {
+        "id": "D",
+        "text": "Market surplus"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Elastic demand changes proportionately more than the price change."
+  },
+  {
+    "id": 23,
+    "unit": 1,
+    "text": "A consumer purchases fewer units of a product because its quality has declined, although the price remains unchanged. Which factor has influenced demand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Product quality"
+      },
+      {
+        "id": "B",
+        "text": "Cost of labour"
+      },
+      {
+        "id": "C",
+        "text": "Number of producers"
+      },
+      {
+        "id": "D",
+        "text": "Production technology"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Quality is a non-price determinant of demand."
+  },
+  {
+    "id": 24,
+    "unit": 1,
+    "text": "A manufacturer prepares a schedule showing the different quantities it is willing to offer for sale at different prices during a given period. What is this schedule called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demand schedule"
+      },
+      {
+        "id": "B",
+        "text": "Supply schedule"
+      },
+      {
+        "id": "C",
+        "text": "Consumption schedule"
+      },
+      {
+        "id": "D",
+        "text": "Utility schedule"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Marginal utility is the extra satisfaction from one additional unit."
+  },
+  {
+    "id": 25,
+    "unit": 1,
+    "text": "A company finds that customers are willing to purchase a product only when its quality and after-sales service meet their expectations. Which determinant influences demand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consumer preferences and product attributes"
+      },
+      {
+        "id": "B",
+        "text": "Producer's fixed expenditure"
+      },
+      {
+        "id": "C",
+        "text": "Factory depreciation"
+      },
+      {
+        "id": "D",
+        "text": "Machinery utilisation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Product attributes and preferences influence consumer choice."
+  },
+  {
+    "id": 26,
+    "unit": 1,
+    "text": "A manufacturer offers 200 units for sale at one price and 300 units at a higher price, other factors remaining constant. Which relationship is demonstrated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive relationship between price and quantity supplied"
+      },
+      {
+        "id": "B",
+        "text": "Negative relationship between price and quantity supplied"
+      },
+      {
+        "id": "C",
+        "text": "Inverse relationship between income and demand"
+      },
+      {
+        "id": "D",
+        "text": "Negative relationship between utility and consumption"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Other things equal, a higher price encourages a larger quantity supplied."
+  },
+  {
+    "id": 27,
+    "unit": 1,
+    "text": "A company observes that demand for its products differs significantly between urban and rural markets. Which factor should it consider while estimating market demand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Geographical characteristics of consumers"
+      },
+      {
+        "id": "B",
+        "text": "Factory depreciation rate"
+      },
+      {
+        "id": "C",
+        "text": "Machinery maintenance schedule"
+      },
+      {
+        "id": "D",
+        "text": "Production overhead allocation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Location influences customer needs, access and purchasing patterns."
+  },
+  {
+    "id": 28,
+    "unit": 1,
+    "text": "A business observes that demand for a product is influenced by the prices of other goods used together with it. Which relationship should the company examine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complementary goods relationship"
+      },
+      {
+        "id": "B",
+        "text": "Fixed and variable cost relationship"
+      },
+      {
+        "id": "C",
+        "text": "Labour and capital relationship"
+      },
+      {
+        "id": "D",
+        "text": "Revenue and depreciation relationship"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Complementary goods are used together, linking their demand."
+  },
+  {
+    "id": 29,
+    "unit": 1,
+    "text": "A manufacturer estimates the number of products customers may purchase during the next financial year to plan its operations. Which business activity is being performed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demand forecasting"
+      },
+      {
+        "id": "B",
+        "text": "Cost allocation"
+      },
+      {
+        "id": "C",
+        "text": "Transfer pricing"
+      },
+      {
+        "id": "D",
+        "text": "National income estimation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Demand forecasting estimates future customer purchases."
+  },
+  {
+    "id": 30,
+    "unit": 1,
+    "text": "A company faces an unexpected reduction in the availability of raw materials because of transportation disruptions. Which market-side effect is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduced availability of goods for sale"
+      },
+      {
+        "id": "B",
+        "text": "Automatic increase in consumer income"
+      },
+      {
+        "id": "C",
+        "text": "Increase in total utility"
+      },
+      {
+        "id": "D",
+        "text": "Elimination of market demand"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Input shortages constrain production and reduce goods available for sale."
+  },
+  {
+    "id": 31,
+    "unit": 1,
+    "text": "A consumer's willingness to purchase a product is supported by both the desire to own it and the financial capacity to pay. Which concept is represented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Effective demand"
+      },
+      {
+        "id": "B",
+        "text": "Latent supply"
+      },
+      {
+        "id": "C",
+        "text": "Producer equilibrium"
+      },
+      {
+        "id": "D",
+        "text": "Fixed demand"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Effective demand combines willingness and ability to pay."
+  },
+  {
+    "id": 32,
+    "unit": 1,
+    "text": "A firm studies the relationship between the quantity demanded of a product and the price of a related product. Which economic tool would help measure this relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cross-price elasticity of demand"
+      },
+      {
+        "id": "B",
+        "text": "Average production cost"
+      },
+      {
+        "id": "C",
+        "text": "Marginal productivity"
+      },
+      {
+        "id": "D",
+        "text": "National income multiplier"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Cross-price elasticity measures how demand responds to a related good’s price."
+  },
+  {
+    "id": 33,
+    "unit": 2,
+    "text": "A manufacturing company uses a specified combination of labour, machinery and raw materials to produce a given quantity of output. Which concept represents this input-output relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Production function"
+      },
+      {
+        "id": "B",
+        "text": "Consumption function"
+      },
+      {
+        "id": "C",
+        "text": "Demand schedule"
+      },
+      {
+        "id": "D",
+        "text": "Utility function"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A production function relates quantities of inputs to output."
+  },
+  {
+    "id": 34,
+    "unit": 2,
+    "text": "A factory employs additional workers while keeping all other inputs unchanged. It examines the change in total production resulting from this increase in labour. Which concept is being studied?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Marginal product"
+      },
+      {
+        "id": "B",
+        "text": "Average revenue"
+      },
+      {
+        "id": "C",
+        "text": "Consumer surplus"
+      },
+      {
+        "id": "D",
+        "text": "National output"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Marginal product is the extra output from one additional unit of an input."
+  },
+  {
+    "id": 35,
+    "unit": 2,
+    "text": "A company calculates the output produced per worker during a particular production period. Which measure is being determined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Average product of labour"
+      },
+      {
+        "id": "B",
+        "text": "Marginal revenue"
+      },
+      {
+        "id": "C",
+        "text": "Total fixed cost"
+      },
+      {
+        "id": "D",
+        "text": "Price elasticity"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Average product of labour equals total output divided by workers employed."
+  },
+  {
+    "id": 36,
+    "unit": 2,
+    "text": "A manufacturing plant uses land, labour and capital as inputs to produce industrial equipment. Which category of production inputs does machinery represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capital"
+      },
+      {
+        "id": "B",
+        "text": "Labour"
+      },
+      {
+        "id": "C",
+        "text": "Land"
+      },
+      {
+        "id": "D",
+        "text": "Entrepreneurship only"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Machinery is produced equipment used in production, so it is capital."
+  },
+  {
+    "id": 37,
+    "unit": 2,
+    "text": "A company analyses the expenditure that would continue even if its production temporarily stopped in the short run. Which cost category is relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fixed cost"
+      },
+      {
+        "id": "B",
+        "text": "Variable cost"
+      },
+      {
+        "id": "C",
+        "text": "Marginal cost"
+      },
+      {
+        "id": "D",
+        "text": "Direct material cost"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Fixed costs continue in the short run even with no output."
+  },
+  {
+    "id": 38,
+    "unit": 2,
+    "text": "A factory incurs depreciation on its machinery over the period of production. How is this expenditure generally treated in cost analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fixed cost"
+      },
+      {
+        "id": "B",
+        "text": "Variable cost"
+      },
+      {
+        "id": "C",
+        "text": "Marginal utility"
+      },
+      {
+        "id": "D",
+        "text": "Consumer expenditure"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Time-based depreciation is generally treated as a fixed cost."
+  },
+  {
+    "id": 39,
+    "unit": 2,
+    "text": "A manufacturer identifies that its total variable expenditure increases as production volume increases. Which cost relationship is being examined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Variable cost behaviour"
+      },
+      {
+        "id": "B",
+        "text": "Consumer surplus"
+      },
+      {
+        "id": "C",
+        "text": "Marginal utility"
+      },
+      {
+        "id": "D",
+        "text": "National income"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Total variable cost changes with the volume of production."
+  },
+  {
+    "id": 40,
+    "unit": 2,
+    "text": "A company compares its total revenue with its total production expenditure to identify the level at which it neither earns profit nor incurs loss. Which concept is being examined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Break-even point"
+      },
+      {
+        "id": "B",
+        "text": "Consumer equilibrium"
+      },
+      {
+        "id": "C",
+        "text": "Market equilibrium"
+      },
+      {
+        "id": "D",
+        "text": "Production possibility"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Break-even occurs where total revenue equals total cost."
+  },
+  {
+    "id": 41,
+    "unit": 2,
+    "text": "An enterprise examines the level of production at which its total revenue covers all fixed and variable costs. What is the resulting financial position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No profit and no loss"
+      },
+      {
+        "id": "B",
+        "text": "Maximum economic profit"
+      },
+      {
+        "id": "C",
+        "text": "Maximum consumer surplus"
+      },
+      {
+        "id": "D",
+        "text": "Negative production capacity"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Covering all fixed and variable costs leaves neither profit nor loss."
+  },
+  {
+    "id": 42,
+    "unit": 2,
+    "text": "A company enters into an agreement to sell its products to distributors at different stages of the distribution chain. Which pricing consideration should it examine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distribution-related pricing"
+      },
+      {
+        "id": "B",
+        "text": "Consumer utility measurement"
+      },
+      {
+        "id": "C",
+        "text": "National income calculation"
+      },
+      {
+        "id": "D",
+        "text": "Production function"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Distribution stages, margins and channel arrangements affect pricing."
+  },
+  {
+    "id": 43,
+    "unit": 2,
+    "text": "A firm decides to charge different prices for the same service depending on the time at which customers use it. Which pricing approach does this resemble?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time-based pricing"
+      },
+      {
+        "id": "B",
+        "text": "Transfer pricing"
+      },
+      {
+        "id": "C",
+        "text": "Cost-plus pricing"
+      },
+      {
+        "id": "D",
+        "text": "Price leadership"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Time-based pricing varies the price according to when a service is used."
+  },
+  {
+    "id": 44,
+    "unit": 2,
+    "text": "An airline increases ticket prices during periods of heavy passenger traffic and reduces them during low-demand periods. Which pricing consideration is demonstrated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demand-based pricing"
+      },
+      {
+        "id": "B",
+        "text": "Transfer pricing"
+      },
+      {
+        "id": "C",
+        "text": "Marginal cost pricing only"
+      },
+      {
+        "id": "D",
+        "text": "Uniform cost allocation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Demand-based pricing adjusts prices to changes in demand."
+  },
+  {
+    "id": 45,
+    "unit": 2,
+    "text": "A company operating in a competitive industry cannot independently charge a significantly higher price because customers can easily switch to other sellers. Which market characteristic is responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Availability of close substitutes and competition"
+      },
+      {
+        "id": "B",
+        "text": "Absence of market information"
+      },
+      {
+        "id": "C",
+        "text": "Complete government ownership"
+      },
+      {
+        "id": "D",
+        "text": "Exclusive control over supply"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Close substitutes let customers switch sellers and limit pricing power."
+  },
+  {
+    "id": 46,
+    "unit": 2,
+    "text": "A company analyses whether its production cost per unit is affected by the scale of operations and the availability of specialised machinery. Which concept is relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-run cost behaviour"
+      },
+      {
+        "id": "B",
+        "text": "Consumer utility"
+      },
+      {
+        "id": "C",
+        "text": "Demand elasticity"
+      },
+      {
+        "id": "D",
+        "text": "National income accounting"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Long-run cost analysis allows all inputs and the scale of production to change."
+  },
+  {
+    "id": 47,
+    "unit": 2,
+    "text": "A firm considers entering an industry where existing companies have substantial control over essential distribution channels. Which factor may create a barrier to entry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Restricted access to distribution networks"
+      },
+      {
+        "id": "B",
+        "text": "Unlimited availability of customers"
+      },
+      {
+        "id": "C",
+        "text": "Absence of production expenditure"
+      },
+      {
+        "id": "D",
+        "text": "Complete freedom from competition"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Limited access to distribution can prevent new competitors reaching customers."
+  },
+  {
+    "id": 48,
+    "unit": 2,
+    "text": "A company operating in a monopoly market examines the possibility of charging different prices in separate customer markets. Which factor is necessary for successful price discrimination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separation of markets and limited resale between them"
+      },
+      {
+        "id": "B",
+        "text": "Identical willingness to pay among all consumers"
+      },
+      {
+        "id": "C",
+        "text": "Perfect competition in every market"
+      },
+      {
+        "id": "D",
+        "text": "Complete absence of market control"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Separate markets and limited resale allow different prices to be maintained."
+  },
+  {
+    "id": 49,
+    "unit": 2,
+    "text": "A manufacturing firm examines whether the additional output generated by each successive unit of labour is increasing or decreasing. Which production measure is relevant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Marginal product of labour"
+      },
+      {
+        "id": "B",
+        "text": "Average fixed cost"
+      },
+      {
+        "id": "C",
+        "text": "Total revenue"
+      },
+      {
+        "id": "D",
+        "text": "Consumer expenditure"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Marginal product measures the extra output from successive units of labour."
+  },
+  {
+    "id": 50,
+    "unit": 2,
+    "text": "A firm operates in a market where products are homogeneous, buyers and sellers are numerous, and individual firms have no significant control over market price. Which characteristic is demonstrated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Price-taking behaviour"
+      },
+      {
+        "id": "B",
+        "text": "Price leadership"
+      },
+      {
+        "id": "C",
+        "text": "Product differentiation"
+      },
+      {
+        "id": "D",
+        "text": "Exclusive market control"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A firm in perfect competition accepts the market price."
+  },
+  {
+    "id": 51,
+    "unit": 3,
+    "text": "A country's national income is calculated by adding the earnings received by individuals and businesses from productive activities. Which method of national income estimation is being used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Income method"
+      },
+      {
+        "id": "B",
+        "text": "Expenditure method"
+      },
+      {
+        "id": "C",
+        "text": "Output method"
+      },
+      {
+        "id": "D",
+        "text": "Utility method"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The income method sums earnings from productive activities."
+  },
+  {
+    "id": 52,
+    "unit": 3,
+    "text": "An economist calculates national income by adding household consumption, business investment, government expenditure and net exports. Which method is applied?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Income method"
+      },
+      {
+        "id": "B",
+        "text": "Expenditure method"
+      },
+      {
+        "id": "C",
+        "text": "Production function method"
+      },
+      {
+        "id": "D",
+        "text": "Marginal utility method"
+      }
+    ],
+    "answer": "B",
+    "explanation": "The expenditure method adds consumption, investment, government spending and net exports."
+  },
+  {
+    "id": 53,
+    "unit": 3,
+    "text": "A country records an increase in its total population while its national income remains unchanged. What is the likely impact on per capita income?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases"
+      },
+      {
+        "id": "B",
+        "text": "It increases"
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged"
+      },
+      {
+        "id": "D",
+        "text": "It becomes zero"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Per capita income equals national income divided by population."
+  },
+  {
+    "id": 54,
+    "unit": 3,
+    "text": "An economist excludes the value of intermediate goods while calculating national output to prevent the same production value from being counted more than once. Which issue is being avoided?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Double counting"
+      },
+      {
+        "id": "B",
+        "text": "Price discrimination"
+      },
+      {
+        "id": "C",
+        "text": "Cost escalation"
+      },
+      {
+        "id": "D",
+        "text": "Market disequilibrium"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Excluding intermediate goods avoids counting the same value multiple times."
+  },
+  {
+    "id": 55,
+    "unit": 3,
+    "text": "A company observes that its customers increase their consumption expenditure when their disposable income increases. Which relationship is being examined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consumption function"
+      },
+      {
+        "id": "B",
+        "text": "Production function"
+      },
+      {
+        "id": "C",
+        "text": "Cost function"
+      },
+      {
+        "id": "D",
+        "text": "Supply function"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The consumption function relates consumption expenditure to disposable income."
+  },
+  {
+    "id": 56,
+    "unit": 3,
+    "text": "A household receives an additional ₹10,000 as disposable income and spends ₹8,000 of it on consumption. What does the additional spending represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Marginal propensity to consume"
+      },
+      {
+        "id": "B",
+        "text": "Marginal propensity to save"
+      },
+      {
+        "id": "C",
+        "text": "Average fixed cost"
+      },
+      {
+        "id": "D",
+        "text": "Marginal product"
+      }
+    ],
+    "answer": "A",
+    "explanation": "MPC = change in consumption / change in income = 8,000 / 10,000 = 0.8."
+  },
+  {
+    "id": 57,
+    "unit": 3,
+    "text": "A company invests in new production equipment because it expects future demand for its products to increase. Which factor of the investment function influences this decision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Expected future profitability"
+      },
+      {
+        "id": "B",
+        "text": "Past household consumption only"
+      },
+      {
+        "id": "C",
+        "text": "Consumer utility"
+      },
+      {
+        "id": "D",
+        "text": "Existing product differentiation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Higher expected profitability encourages investment in productive capacity."
+  },
+  {
+    "id": 58,
+    "unit": 3,
+    "text": "An economy experiences a period of exceptionally high business activity, strong sales and increasing investment before economic activity begins to slow down. Which business cycle stage is being described?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peak"
+      },
+      {
+        "id": "B",
+        "text": "Trough"
+      },
+      {
+        "id": "C",
+        "text": "Recovery"
+      },
+      {
+        "id": "D",
+        "text": "Depression"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The peak is the high point of the cycle before activity slows."
+  },
+  {
+    "id": 59,
+    "unit": 3,
+    "text": "An economy reaches the lowest point of its economic activity after a prolonged decline and begins showing signs of improvement. Which business cycle phase is represented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peak"
+      },
+      {
+        "id": "B",
+        "text": "Trough"
+      },
+      {
+        "id": "C",
+        "text": "Prosperity"
+      },
+      {
+        "id": "D",
+        "text": "Boom"
+      }
+    ],
+    "answer": "B",
+    "explanation": "The trough is the lowest point before economic recovery."
+  },
+  {
+    "id": 60,
+    "unit": 3,
+    "text": "An engineering company experiences a decline in orders because economic activity across several industries is slowing down. Which business planning response is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review production schedules and inventory requirements"
+      },
+      {
+        "id": "B",
+        "text": "Increase production without assessing demand"
+      },
+      {
+        "id": "C",
+        "text": "Ignore changes in market conditions"
+      },
+      {
+        "id": "D",
+        "text": "Commit all available funds to expansion"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lower demand calls for reviewing output plans and inventories."
+  },
+  {
+    "id": 61,
+    "unit": 3,
+    "text": "A central bank changes the bank rate to influence the borrowing and lending decisions of commercial banks. Which monetary policy mechanism is being used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bank rate mechanism"
+      },
+      {
+        "id": "B",
+        "text": "Public expenditure mechanism"
+      },
+      {
+        "id": "C",
+        "text": "Income tax mechanism"
+      },
+      {
+        "id": "D",
+        "text": "Import substitution mechanism"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The bank rate influences commercial bank borrowing and lending conditions."
+  },
+  {
+    "id": 62,
+    "unit": 3,
+    "text": "A commercial bank faces a change in the statutory liquidity requirements prescribed by the central bank. Which area of economic policy is involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monetary regulation"
+      },
+      {
+        "id": "B",
+        "text": "Fiscal expenditure"
+      },
+      {
+        "id": "C",
+        "text": "Industrial production"
+      },
+      {
+        "id": "D",
+        "text": "International marketing"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Liquidity requirements are central-bank instruments of monetary regulation."
+  },
+  {
+    "id": 63,
+    "unit": 3,
+    "text": "A government provides financial assistance to selected industries to encourage investment in renewable energy infrastructure. Which fiscal instrument is being used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subsidy"
+      },
+      {
+        "id": "B",
+        "text": "Bank rate"
+      },
+      {
+        "id": "C",
+        "text": "Reserve requirement"
+      },
+      {
+        "id": "D",
+        "text": "Open market operation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A subsidy is government financial assistance supporting selected activities."
+  },
+  {
+    "id": 64,
+    "unit": 3,
+    "text": "During a period of economic slowdown, the government introduces a temporary employment programme to support household earnings and purchasing capacity. Which economic objective is being pursued?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stabilisation of economic activity"
+      },
+      {
+        "id": "B",
+        "text": "Reduction of productive employment"
+      },
+      {
+        "id": "C",
+        "text": "Restriction of household income"
+      },
+      {
+        "id": "D",
+        "text": "Elimination of business investment"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Employment support helps stabilise income, purchasing power and activity."
+  },
+  {
+    "id": 65,
+    "unit": 3,
+    "text": "A company plans to launch a new product but observes that the economy is experiencing unstable output and unpredictable consumer expenditure. Which factor should receive particular attention during business planning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Business cycle fluctuations"
+      },
+      {
+        "id": "B",
+        "text": "Historical product colour preferences only"
+      },
+      {
+        "id": "C",
+        "text": "Factory layout alone"
+      },
+      {
+        "id": "D",
+        "text": "Employee attendance records alone"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Business cycle fluctuations affect demand, output and investment plans."
+  },
+  {
+    "id": 66,
+    "unit": 3,
+    "text": "An engineering organisation plans a long-term capital investment and studies the country's national income trends, household expenditure patterns and expected economic growth. Why is this analysis important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It helps estimate future market potential and investment feasibility"
+      },
+      {
+        "id": "B",
+        "text": "It eliminates all business risks"
+      },
+      {
+        "id": "C",
+        "text": "It guarantees a fixed selling price"
+      },
+      {
+        "id": "D",
+        "text": "It removes the need for production planning"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Macroeconomic trends inform expected market demand and investment feasibility."
+  }
+]
